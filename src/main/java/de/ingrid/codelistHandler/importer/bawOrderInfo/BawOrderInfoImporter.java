@@ -104,7 +104,7 @@ public class BawOrderInfoImporter implements Importer {
         for (OrderInfoItem item : items) {
             CodeListEntry entry = new CodeListEntry();
             entry.setId(item.getOrderId());
-            String label = item.getOrdernumber() + " - " + item.getJob();
+            String label = item.getOrdernumber() + " - " + item.getTask();
             entry.setField("de", label);
             entries.add(entry);
         }
